@@ -1,0 +1,10 @@
+{
+  // ONTIK Apps website — Cloudflare Worker (static assets only, no server code).
+  // "name" must stay "ontik-apps" so it deploys to the existing Worker
+  // and keeps the same link: https://ontik-apps.samimlab.workers.dev
+  "name": "ontik-apps",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "./public"
+  }
+}

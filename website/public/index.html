@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONTIK Apps — Android apps &amp; games</title>
+<meta name="description" content="Download Samim's Android apps and games: NEXORA, Namora, FreshWork, OntikSpace, FoxiAlert, ClearFloat and SHADOW.">
+<meta name="theme-color" content="#141519">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141519'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23c9a227' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#faf9f6; --surface:#ffffff; --ink:#17181c; --muted:#5f636b;
+  --line:#e7e4dc; --accent:#0f766e; --accent-ink:#ffffff;
+  --dark:#141519; --gold:#c9a227; --radius:18px;
+  --shadow:0 1px 2px rgba(23,24,28,.05),0 8px 24px rgba(23,24,28,.06);
+  --shadow-hover:0 2px 4px rgba(23,24,28,.06),0 16px 36px rgba(23,24,28,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+svg.icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:rgba(250,249,246,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:.02em;font-size:1.05rem}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:var(--dark);display:grid;place-items:center}
+.brand-mark span{width:16px;height:16px;border:3px solid var(--gold);border-radius:50%}
+.header-note{margin-left:auto;color:var(--muted);font-size:.85rem;display:flex;align-items:center;gap:7px}
+.header-note .icon{width:16px;height:16px}
+@media(max-width:560px){.header-note{display:none}}
+
+/* Hero */
+.hero{padding:52px 0 30px}
+.hero h1{font-size:clamp(1.35rem,3.2vw,1.9rem);line-height:1.2;letter-spacing:-.01em;max-width:24ch}
+.hero p{color:var(--muted);margin-top:12px;max-width:52ch;font-size:1.02rem}
+.search{margin-top:26px;position:relative;max-width:560px}
+.search .icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--muted);pointer-events:none}
+.search input{width:100%;height:52px;border:1px solid var(--line);border-radius:999px;background:var(--surface);padding:0 48px 0 46px;font-size:1rem;color:var(--ink);box-shadow:var(--shadow);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--muted);display:none;place-items:center;transition:background .18s,color .18s}
+.search-clear:hover{background:#f0eee8;color:var(--ink)}
+.search-clear .icon{position:static;transform:none;width:17px;height:17px}
+.search.has-text .search-clear{display:grid}
+
+/* Category chips */
+.chips{display:flex;gap:8px;flex-wrap:wrap;padding:6px 0 26px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.chip:hover{color:var(--ink);border-color:#d4d0c4}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--dark);border-color:var(--dark);color:#fff}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding-bottom:64px}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;cursor:pointer;text-align:left;width:100%}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#dcd8cc}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.card-top{display:flex;gap:14px;align-items:center}
+.tile{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;flex:none;overflow:hidden}
+.tile img.logo{width:100%;height:100%;object-fit:cover;display:block}
+.tile .icon{width:27px;height:27px}
+.card h2{font-size:1.08rem;letter-spacing:-.01em;line-height:1.25}
+.card-cat{color:var(--muted);font-size:.82rem;margin-top:2px}
+.card-short{color:var(--muted);font-size:.93rem;flex:1}
+.card-meta{display:flex;gap:14px;color:var(--muted);font-size:.83rem;font-variant-numeric:tabular-nums}
+.card-meta b{color:var(--ink);font-weight:600}
+.card-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;padding:10px 20px;font-weight:600;font-size:.92rem;text-decoration:none;transition:background .2s,transform .15s,border-color .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn .icon{width:17px;height:17px}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#0b5f58}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:#c9c4b4;background:#f6f4ee}
+.btn[aria-disabled="true"]{background:#eeece5;color:var(--muted);cursor:default;pointer-events:none}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* States */
+.state{grid-column:1/-1;text-align:center;padding:56px 20px;color:var(--muted)}
+.state h2{color:var(--ink);font-size:1.15rem;margin-bottom:6px}
+.state .btn{margin-top:16px}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:30px 0 42px;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+footer .foot-brand{font-weight:700;color:var(--ink)}
+footer .spacer{flex:1}
+
+/* Detail modal */
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(20,21,25,.52);display:none;align-items:flex-end;justify-content:center;padding:0}
+.overlay.open{display:flex}
+.sheet{background:var(--bg);width:100%;max-width:680px;max-height:92dvh;overflow-y:auto;border-radius:24px 24px 0 0;padding:26px 24px 36px;animation:sheet-in .24s ease both;overscroll-behavior:contain}
+@media(min-width:720px){.overlay{align-items:center;padding:24px}.sheet{border-radius:24px}}
+@keyframes sheet-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sheet-head{display:flex;gap:16px;align-items:flex-start}
+.sheet-head .tile{width:76px;height:76px;border-radius:21px}
+.sheet-head .tile .icon{width:33px;height:33px}
+.sheet-head h2{font-size:1.45rem;letter-spacing:-.02em;line-height:1.2}
+.sheet-sub{color:var(--muted);font-size:.9rem;margin-top:3px}
+.sheet-close{margin-left:auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;color:var(--muted);transition:color .18s,border-color .18s,transform .15s}
+.sheet-close:hover{color:var(--ink);border-color:#c9c4b4}
+.sheet-close:active{transform:scale(.94)}
+.sheet-close .icon{width:18px;height:18px}
+.sheet-cta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 4px}
+.sheet-cta .btn{padding:12px 26px}
+.sheet section{margin-top:26px}
+.sheet h3{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.sheet .desc{color:#33353b}
+.features{list-style:none;display:grid;gap:9px}
+.features li{display:flex;gap:10px;align-items:flex-start}
+.features .icon{width:18px;height:18px;color:var(--accent);margin-top:2px}
+.versions{display:grid;gap:10px}
+.version{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.version-info{flex:1;min-width:180px}
+.version-num{font-weight:700;font-variant-numeric:tabular-nums}
+.version-num .latest-tag{margin-left:8px;background:rgba(15,118,110,.12);color:var(--accent);font-size:.72rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;vertical-align:2px}
+.version-meta{color:var(--muted);font-size:.83rem;margin-top:2px;font-variant-numeric:tabular-nums}
+.version-notes{color:var(--muted);font-size:.88rem;margin-top:5px}
+.version .btn{padding:8px 16px;font-size:.87rem}
+.install-note{display:flex;gap:10px;background:#f3f1ea;border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:.88rem;margin-top:26px}
+.install-note .icon{width:18px;height:18px;margin-top:1px;color:var(--accent)}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+
+/* Premium glass finish — classic, restrained */
+body{background:#f4f2ec}
+header{background:rgba(244,242,236,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid rgba(23,24,28,.08)}
+.hero{margin-top:20px;background:#141519;color:#f5f3ec;border-radius:24px;padding:30px 32px 28px;box-shadow:0 24px 60px rgba(20,21,25,.22)}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.01em}
+.hero p{color:rgba(245,243,236,.72)}
+.search input{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:none}
+.search input::placeholder{color:rgba(245,243,236,.55)}
+.search input:focus{border-color:rgba(201,162,39,.7);box-shadow:0 0 0 3px rgba(201,162,39,.18)}
+.search .icon{color:rgba(245,243,236,.6)}
+.search-clear{color:rgba(245,243,236,.7)}
+.search-clear:hover{background:rgba(255,255,255,.12);color:#fff}
+.chips{padding-top:24px}
+.chip{background:rgba(255,255,255,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:rgba(23,24,28,.1)}
+.chip[aria-pressed="true"]{background:#141519;color:#f5f3ec}
+.card{background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(255,255,255,.9);box-shadow:0 1px 2px rgba(23,24,28,.04),0 18px 40px rgba(23,24,28,.07);border-radius:22px}
+.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(23,24,28,.05),0 28px 54px rgba(23,24,28,.12);border-color:#fff}
+.tile{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 18px rgba(23,24,28,.12)}
+.btn-primary{background:#141519;color:#f5f3ec}
+.btn-primary:hover{background:#26282f}
+.btn-ghost{background:rgba(255,255,255,.6)}
+.sheet{background:rgba(250,249,246,.92);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid rgba(255,255,255,.8);box-shadow:0 32px 80px rgba(20,21,25,.28)}
+.version{background:rgba(255,255,255,.75);border-color:rgba(23,24,28,.08)}
+.version-num .latest-tag{background:rgba(201,162,39,.16);color:#8a6d14}
+.features .icon{color:#8a6d14}
+.install-note{background:rgba(255,255,255,.6)}
+@media(max-width:560px){.hero{padding:24px 20px 22px;border-radius:20px}.hero h1{font-size:1.3rem}.hero p{font-size:.95rem}}
+
+.main-nav{display:flex;gap:4px;margin-left:auto}
+.main-nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;padding:9px 14px;border-radius:999px;transition:background .18s,color .18s}
+.main-nav a:hover{background:rgba(255,255,255,.7);color:var(--ink)}
+.header-note{margin-left:10px}
+@media(max-width:560px){.main-nav a{padding:8px 10px}}
+.skeleton{border-radius:22px;border:1px solid rgba(255,255,255,.9);background:rgba(255,255,255,.65);padding:22px;min-height:210px}
+.skeleton .bar{height:14px;border-radius:7px;background:#e9e6dd;margin-bottom:14px}
+.skeleton .bar.big{width:56px;height:56px;border-radius:16px}
+.skeleton .bar.w60{width:60%}.skeleton .bar.w85{width:85%}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#" id="brandLink" aria-label="ONTIK Apps home">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <span id="brandName">ONTIK Apps</span>
+    </a>
+    <nav class="main-nav" aria-label="Main"><a href="#apps">Apps</a><a href="#about">About</a></nav><span class="header-note" id="headerNote"></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 id="heroTitle">Apps &amp; games for Android</h1>
+    <p id="heroTagline">Made one at a time. Download the latest version, or open an app to see its full version history.</p>
+    <div class="search" id="searchBox">
+      <span id="searchIcon" aria-hidden="true"></span>
+      <input id="searchInput" type="search" placeholder="Search apps…" aria-label="Search apps" autocomplete="off">
+      <button class="search-clear" id="searchClear" type="button" aria-label="Clear search"></button>
+    </div>
+  </section>
+
+  <nav class="chips" id="chips" aria-label="Filter by category"></nav>
+
+  <span id="apps"></span><section class="grid" id="grid" aria-live="polite"></section>
+</main>
+
+<footer id="about">
+  <div class="wrap">
+    <span class="foot-brand" id="footBrand">ONTIK Apps</span>
+    <span>Android APK downloads. No account needed.</span>
+    <span class="spacer"></span>
+    <span id="footDev"></span>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<script>
+"use strict";
+/* Inline Lucide icons (lucide-static v1.96.0, ISC licence) — one consistent family. */
+const ICONS = {
+  "message-circle": '<path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/>',
+  "globe": '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+  "briefcase": '<path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/>',
+  "layers": '<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>',
+  "bell": '<path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/>',
+  "moon": '<path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/>',
+  "eraser": '<path d="M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21"/><path d="m5.082 11.09 8.828 8.828"/>',
+  "download": '<path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/>',
+  "search": '<path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/>',
+  "x": '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+  "check": '<path d="M20 6 9 17l-5-5"/>',
+  "shield": '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+  "smartphone": '<rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/>',
+  "package": '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/>'
+};
+function icon(name){
+  const body = ICONS[name] || ICONS["package"];
+  return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + body + "</svg>";
+}
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+const grid = document.getElementById("grid");
+const chipsEl = document.getElementById("chips");
+const searchBox = document.getElementById("searchBox");
+const searchInput = document.getElementById("searchInput");
+const overlay = document.getElementById("overlay");
+const sheet = document.getElementById("sheet");
+
+document.getElementById("searchIcon").innerHTML = icon("search");
+document.getElementById("searchClear").innerHTML = icon("x");
+document.getElementById("headerNote").innerHTML = icon("smartphone") + "<span>Android APKs, direct download</span>";
+
+let APPS = [];
+let activeCategory = "All";
+let query = "";
+let lastFocused = null;
+
+function latest(app){ return (app.versions && app.versions[0]) || {}; }
+function tileStyle(app){
+  const accent = /^#[0-9a-fA-F]{6}$/.test(app.accent || "") ? app.accent : "#0f766e";
+  return 'style="background:' + accent + '1f;color:' + accent + '"';
+}
+function logoHtml(app){
+  if (app.logo) return '<span class="tile"><img class="logo" src="' + app.logo + '" alt="' + esc(app.name) + ' logo" width="76" height="76"></span>';
+  return '<span class="tile" ' + tileStyle(app) + ">" + icon(app.icon) + "</span>";
+}
+function downloadBtn(v, label, cls){
+  if (v && v.download) {
+    return '<a class="btn ' + cls + '" href="' + esc(v.download) + '" rel="noopener">' + icon("download") + esc(label) + "</a>";
+  }
+  return '<span class="btn" aria-disabled="true">Coming soon</span>';
+}
+
+const observer = ("IntersectionObserver" in window) ? new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); observer.unobserve(e.target); } });
+}, {threshold: 0.08}) : null;
+
+function renderChips(){
+  const cats = ["All"].concat([...new Set(APPS.map(a => a.category).filter(Boolean))]);
+  chipsEl.innerHTML = cats.map(c =>
+    '<button type="button" class="chip" data-cat="' + esc(c) + '" aria-pressed="' + (c === activeCategory) + '">' + esc(c) + "</button>"
+  ).join("");
+  chipsEl.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
+    activeCategory = btn.dataset.cat;
+    renderChips(); renderGrid();
+  }));
+}
+
+function matches(app){
+  if (activeCategory !== "All" && app.category !== activeCategory) return false;
+  if (!query) return true;
+  const hay = (app.name + " " + app.category + " " + app.short + " " + app.description).toLowerCase();
+  return query.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+}
+
+function renderGrid(){
+  const list = APPS.filter(matches);
+  if (!list.length) {
+    grid.innerHTML = '<div class="state"><h2>Nothing found</h2><p>No app matches “' + esc(query) + '”' +
+      (activeCategory !== "All" ? " in " + esc(activeCategory) : "") + '.</p>' +
+      '<button type="button" class="btn btn-ghost" id="resetBtn">Show all apps</button></div>';
+    document.getElementById("resetBtn").addEventListener("click", resetFilters);
+    return;
+  }
+  grid.innerHTML = list.map((app, idx) => {
+    const v = latest(app);
+    const meta = [];
+    if (v.version) meta.push("<span>Version <b>" + esc(v.version) + "</b></span>");
+    if (v.size) meta.push("<span>Size <b>" + esc(v.size) + "</b></span>");
+    if (v.date) meta.push("<span>Updated <b>" + esc(fmtDate(v.date)) + "</b></span>");
+    return '<article class="card reveal" style="transition-delay:' + Math.min(idx * 45, 270) + 'ms" tabindex="0" role="button" data-id="' + esc(app.id) + '" aria-label="Open ' + esc(app.name) + ' details">' +
+      '<div class="card-top">' + logoHtml(app) +
+      "<div><h2>" + esc(app.name) + '</h2><p class="card-cat">' + esc(app.category) + "</p></div></div>" +
+      '<p class="card-short">' + esc(app.short) + "</p>" +
+      (meta.length ? '<div class="card-meta">' + meta.join("") + "</div>" : "") +
+      '<div class="card-actions">' + downloadBtn(v, "Download", "btn-primary") +
+      '<button type="button" class="btn btn-ghost" data-details="' + esc(app.id) + '">Details</button></div>' +
+      "</article>";
+  }).join("");
+
+  grid.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", e => {
+      if (e.target.closest("a.btn")) return; /* download link works on its own */
+      openDetail(card.dataset.id);
+    });
+    card.addEventListener("keydown", e => {
+      if ((e.key === "Enter" || e.key === " ") && e.target === card) { e.preventDefault(); openDetail(card.dataset.id); }
+    });
+    if (observer) observer.observe(card); else card.classList.add("in");
+  });
+}
+
+function resetFilters(){
+  query = ""; searchInput.value = ""; searchBox.classList.remove("has-text");
+  activeCategory = "All"; renderChips(); renderGrid();
+}
+
+function fmtDate(d){
+  if (!d) return "";
+  const dt = new Date(d + "T00:00:00");
+  if (isNaN(dt)) return d;
+  return dt.toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric"});
+}
+
+function openDetail(id){
+  const app = APPS.find(a => a.id === id);
+  if (!app) return;
+  const v = latest(app);
+  const versions = (app.versions || []).map((ver, i) => {
+    const meta = [fmtDate(ver.date), ver.size].filter(Boolean).join(" · ");
+    return '<div class="version"><div class="version-info">' +
+      '<span class="version-num">v' + esc(ver.version) + (i === 0 ? '<span class="latest-tag">LATEST</span>' : "") + "</span>" +
+      (meta ? '<p class="version-meta">' + esc(meta) + "</p>" : "") +
+      (ver.notes ? '<p class="version-notes">' + esc(ver.notes) + "</p>" : "") +
+      "</div>" + downloadBtn(ver, "Download", i === 0 ? "btn-primary" : "btn-ghost") + "</div>";
+  }).join("");
+
+  sheet.innerHTML =
+    '<div class="sheet-head">' + logoHtml(app) +
+    "<div><h2 id=\"sheetTitle\">" + esc(app.name) + '</h2><p class="sheet-sub">' + esc(app.category) +
+    (v.version ? " · Version " + esc(v.version) : "") + (v.size ? " · " + esc(v.size) : "") + "</p></div>" +
+    '<button type="button" class="sheet-close" id="sheetClose" aria-label="Close">' + icon("x") + "</button></div>" +
+    '<div class="sheet-cta">' + downloadBtn(v, v.download ? "Download latest (v" + v.version + ")" : "", "btn-primary") + "</div>" +
+    "<section><h3>About</h3><p class=\"desc\">" + esc(app.description) + "</p></section>" +
+    (app.features && app.features.length
+      ? "<section><h3>Features</h3><ul class=\"features\">" +
+        app.features.map(f => "<li>" + icon("check") + "<span>" + esc(f) + "</span></li>").join("") + "</ul></section>"
+      : "") +
+    "<section><h3>Version history</h3><div class=\"versions\">" + versions + "</div></section>" +
+    '<p class="install-note">' + icon("shield") + "<span>APKs are downloaded directly. Android may ask you to allow installs from your browser the first time — that is normal for apps installed outside the Play Store.</span></p>";
+
+  lastFocused = document.activeElement;
+  overlay.classList.add("open");
+  document.body.style.overflow = "hidden";
+  sheet.scrollTop = 0;
+  document.getElementById("sheetClose").addEventListener("click", closeDetail);
+  document.getElementById("sheetClose").focus();
+  if (location.hash !== "#" + app.id) history.replaceState(null, "", "#" + app.id);
+}
+
+function closeDetail(){
+  overlay.classList.remove("open");
+  document.body.style.overflow = "";
+  history.replaceState(null, "", location.pathname + location.search);
+  if (lastFocused && lastFocused.focus) lastFocused.focus();
+}
+overlay.addEventListener("click", e => { if (e.target === overlay) closeDetail(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && overlay.classList.contains("open")) closeDetail();
+});
+
+searchInput.addEventListener("input", () => {
+  query = searchInput.value.trim();
+  searchBox.classList.toggle("has-text", query.length > 0);
+  renderGrid();
+});
+document.getElementById("searchClear").addEventListener("click", () => {
+  query = ""; searchInput.value = ""; searchBox.classList.remove("has-text");
+  renderGrid(); searchInput.focus();
+});
+document.getElementById("brandLink").addEventListener("click", e => {
+  e.preventDefault(); resetFilters(); window.scrollTo({top: 0, behavior: "smooth"});
+});
+
+function showError(){
+  grid.innerHTML = '<div class="state"><h2>Could not load the app list</h2>' +
+    "<p>Check your connection and try again.</p>" +
+    '<button type="button" class="btn btn-primary" id="retryBtn">Retry</button></div>';
+  document.getElementById("retryBtn").addEventListener("click", load);
+}
+
+/* Auto-sync: ONE GitHub release repo for every app.
+   Tag format: <app-id>-v<version>  (e.g. namora-v10.0)
+   Publishing a new Release there updates this site by itself. */
+let RELEASE_REPO = "";
+function prettyName(id){
+  return id.split("-").filter(Boolean).map(w =>
+    w.length <= 2 ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)
+  ).join(" ");
+}
+async function syncFromGitHub(){
+  if (!RELEASE_REPO) return;
+  try {
+    const res = await fetch("https://api.github.com/repos/" + RELEASE_REPO + "/releases?per_page=100");
+    if (!res.ok) return;
+    const rels = await res.json();
+    if (!Array.isArray(rels)) return;
+    const byApp = {};
+    for (const rel of rels) {
+      if (rel.draft || rel.prerelease) continue;
+      const m = String(rel.tag_name || "").match(/^([a-z0-9-]+)-v(.+)$/i);
+      if (!m) continue;
+      const apk = (rel.assets || []).find(a => /\.apk$/i.test(a.name));
+      if (!apk) continue;
+      const logoAsset = (rel.assets || []).find(a => /^logo\.(png|webp|jpg|jpeg|svg)$/i.test(a.name));
+      const kb = apk.size / 1024;
+      const entry = byApp[m[1]] = byApp[m[1]] || {versions: [], logo: "", notes: "", date: ""};
+      entry.versions.push({
+        version: m[2],
+        date: (rel.published_at || "").slice(0, 10),
+        size: kb >= 1024 ? (kb / 1024).toFixed(kb >= 10240 ? 0 : 2) + " MB" : Math.round(kb) + " KB",
+        notes: (rel.body || rel.name || "").split("\n")[0],
+        download: apk.browser_download_url
+      });
+      /* Releases come newest first: keep the first logo / note / date seen. */
+      if (!entry.logo && logoAsset) entry.logo = logoAsset.browser_download_url;
+      if (!entry.notes) entry.notes = (rel.body || "").split("\n").map(x => x.trim()).filter(Boolean)[0] || "";
+      if (!entry.date) entry.date = (rel.published_at || "").slice(0, 10);
+    }
+    const cmpVer = (a, b) => {
+      const pa = String(a).split(".").map(n => parseInt(n, 10) || 0);
+      const pb = String(b).split(".").map(n => parseInt(n, 10) || 0);
+      for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+        if ((pa[i] || 0) !== (pb[i] || 0)) return (pb[i] || 0) - (pa[i] || 0);
+      }
+      return 0;
+    };
+    let changed = false;
+    const newApps = [];
+    for (const id of Object.keys(byApp)) {
+      const info = byApp[id];
+      info.versions.sort((x, y) => cmpVer(x.version, y.version));
+      const app = APPS.find(a => a.id === id);
+      if (app) {
+        /* Known app: version, size, date and download update by themselves. */
+        app.versions = info.versions;
+        if (!app.logo && info.logo) app.logo = info.logo;
+        changed = true;
+      } else {
+        /* New app: its card is created by itself from the Release. */
+        newApps.push({
+          id: id,
+          name: prettyName(id),
+          category: "Tools",
+          short: info.notes || "A new Android app by Samim.",
+          description: info.notes || "A new Android app by Samim. Download the latest version below.",
+          features: [],
+          icon: "package",
+          accent: "#0f766e",
+          logo: info.logo || "",
+          versions: info.versions
+        });
+        changed = true;
+      }
+    }
+    if (newApps.length) APPS = newApps.concat(APPS);
+    if (changed) { renderChips(); renderGrid(); }
+  } catch (e) { /* keep apps.json data */ }
+}
+
+async function load(){
+  grid.innerHTML = Array.from({length:6}, () => '<div class="skeleton" aria-hidden="true"><div class="bar big"></div><div class="bar w60"></div><div class="bar w85"></div><div class="bar w60"></div></div>').join("");
+  try {
+    const res = await fetch("apps.json", {cache: "no-cache"});
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    APPS = Array.isArray(data.apps) ? data.apps : [];
+    if (data.store) {
+      if (data.store.name) {
+        document.getElementById("brandName").textContent = data.store.name;
+        document.getElementById("footBrand").textContent = data.store.name;
+        document.title = data.store.name + " — Android apps & games";
+      }
+      RELEASE_REPO = data.store.releaseRepo || "";
+        if (data.store.tagline) document.getElementById("heroTagline").textContent = data.store.tagline;
+      if (data.store.developer) document.getElementById("footDev").textContent = "By " + data.store.developer;
+    }
+    renderChips();
+    renderGrid();
+    const wanted = location.hash.replace("#", "");
+    if (wanted && APPS.some(a => a.id === wanted)) openDetail(wanted);
+    syncFromGitHub();
+  } catch (err) {
+    showError();
+  }
+}
+load();
+</script>
+</body>
+</html>

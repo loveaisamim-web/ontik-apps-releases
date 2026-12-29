@@ -1,0 +1,220 @@
+{
+ "apps": [
+  {
+   "accent": "#2563eb",
+   "category": "Communication",
+   "description": "NEXORA is a Telegram client built for everyday messaging: a familiar layout, light and dark themes, and smooth, subtle animations. It signs in with your own Telegram account through the official Telegram library.",
+   "features": [
+    "Classic, familiar chat layout",
+    "Light, Dark and System themes",
+    "In-app update notice with size and changelog",
+    "Subtle 150–250 ms animations"
+   ],
+   "icon": "message-circle",
+   "id": "nexora",
+   "name": "NEXORA",
+   "short": "A clean, fast Telegram client for Android.",
+   "versions": [
+    {
+     "date": "2026-12-28",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/nexora-v1.1.0/NEXORA-1.1.0.apk",
+     "notes": "Classic glass-style interface, theme support and forced in-app update popup.",
+     "size": "38 MB",
+     "version": "1.1.0"
+    }
+   ],
+   "logo": "data:image/webp;base64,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"
+  },
+  {
+   "accent": "#b45309",
+   "category": "Tools",
+   "description": "Namora holds 200 authentic full names for each of 196 countries, in English and in each country's own language and script. A floating bubble copies a name with one tap and moves to the next, and smart fuzzy search finds a country even with a rough spelling.",
+   "features": [
+    "196 countries, 200 names each",
+    "English or the country's own language",
+    "Floating bubble: tap to copy, drag to move",
+    "Smart fuzzy country search"
+   ],
+   "icon": "globe",
+   "id": "namora",
+   "name": "Namora",
+   "short": "Real names from 196 countries, one tap to copy.",
+   "versions": [
+    {
+     "date": "2026-12-28",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/namora-v10.0/Namora10.apk",
+     "notes": "Premium matte-black and gold logo. Installs over v9.",
+     "size": "594 KB",
+     "version": "10.0"
+    },
+    {
+     "date": "",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/namora-v9.0/Namora9.apk",
+     "notes": "Previous release.",
+     "size": "678 KB",
+     "version": "9.0"
+    }
+   ],
+   "logo": "data:image/webp;base64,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"
+  },
+  {
+   "accent": "#0f766e",
+   "category": "Tools",
+   "description": "FreshWork creates an Android work profile and manages it end to end: clone apps from your main profile, install APKs inside, freeze or remove apps, and lock down permissions. Accounts inside stay separate from your main profile.",
+   "features": [
+    "Clone apps into the work profile, one tap or in batches",
+    "Install APKs inside the profile",
+    "Permission lockdown, including location",
+    "Copy–paste works between Main and Work",
+    "Privacy Mode for separate accounts"
+   ],
+   "icon": "briefcase",
+   "id": "freshwork",
+   "name": "FreshWork",
+   "short": "A separate work profile that feels like a second phone.",
+   "versions": [
+    {
+     "date": "2026-12-24",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/freshwork-v32.0/FreshWork32.apk",
+     "notes": "Privacy Mode release. Installs over the previous version.",
+     "size": "370 KB",
+     "version": "32.0"
+    },
+    {
+     "date": "2026-12-24",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/freshwork-v31.0/FreshWork31.apk",
+     "notes": "Previous release.",
+     "size": "354 KB",
+     "version": "31.0"
+    },
+    {
+     "date": "2026-12-21",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/freshwork-v30.0/FreshWork30.apk",
+     "notes": "Speed fixes.",
+     "size": "338 KB",
+     "version": "30.0"
+    }
+   ],
+   "logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20108%20108%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23042F2B%22/%3E%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%230B7A6E%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2312A594%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22108%22%20height%3D%22108%22%20fill%3D%22url%28%23g%29%22/%3E%3Cpath%20d%3D%22M42%2C44%20h16%20a12%2C12%200%200%201%2012%2C12%20v16%20a12%2C12%200%200%201%20-12%2C12%20h-16%20a12%2C12%200%200%201%20-12%2C-12%20v-16%20a12%2C12%200%200%201%2012%2C-12%20z%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.27%22/%3E%3Cpath%20d%3D%22M52%2C29%20h16%20a11%2C11%200%200%201%2011%2C11%20v16%20a11%2C11%200%200%201%20-11%2C11%20h-16%20a11%2C11%200%200%201%20-11%2C-11%20v-16%20a11%2C11%200%200%201%2011%2C-11%20z%22%20fill%3D%22%237FE3CF%22%20fill-opacity%3D%22.59%22/%3E%3Cpath%20d%3D%22M41%2C41%20h16%20a12%2C12%200%200%201%2012%2C12%20v16%20a12%2C12%200%200%201%20-12%2C12%20h-16%20a12%2C12%200%200%201%20-12%2C-12%20v-16%20a12%2C12%200%200%201%2012%2C-12%20z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M42.5%2C51%20h15%20a2.5%2C2.5%200%200%201%202.5%2C2.5%20v2%20a2.5%2C2.5%200%200%201%20-2.5%2C2.5%20h-10.5%20v2.5%20h7%20a2.5%2C2.5%200%200%201%202.5%2C2.5%20v1%20a2.5%2C2.5%200%200%201%20-2.5%2C2.5%20h-7%20v3%20a2.5%2C2.5%200%200%201%20-2.5%2C2.5%20h-2%20a2.5%2C2.5%200%200%201%20-2.5%2C-2.5%20v-16%20a2.5%2C2.5%200%200%201%202.5%2C-2.5%20z%22%20fill%3D%22%2306544C%22/%3E%3Cpath%20d%3D%22M63%2C47%20Q76%2C44%2077%2C29%20Q64%2C33%2063%2C47%20z%22%20fill%3D%22%2334D399%22/%3E%3Cpath%20d%3D%22M64.5%2C45.5%20L75.5%2C31%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.85%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E"
+  },
+  {
+   "accent": "#6d28d9",
+   "category": "Tools",
+   "description": "OntikSpace manages an Android work profile: batch-clone apps, install APKs inside the profile, freeze, pause or delete apps, and keep permissions locked down until you unlock them yourself.",
+   "features": [
+    "Batch clone apps into the work profile",
+    "APK install inside the profile",
+    "Freeze, pause or delete apps",
+    "Permission lockdown, all off by default"
+   ],
+   "icon": "layers",
+   "id": "ontikspace",
+   "name": "OntikSpace",
+   "short": "Work-profile manager: clone, freeze and lock down apps.",
+   "versions": [
+    {
+     "date": "2026-12-17",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/ontikspace-v1.0/OntikSpace1.apk",
+     "notes": "First release.",
+     "size": "49 KB",
+     "version": "1.0"
+    }
+   ],
+   "logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20108%20108%22%3E%3Crect%20width%3D%22108%22%20height%3D%22108%22%20fill%3D%22%230B3B39%22/%3E%3Cpath%20d%3D%22M38%2C34%20v-4%20a6%2C6%200%200%201%206%2C-6%20h20%20a6%2C6%200%200%201%206%2C6%20v4%20h8%20a6%2C6%200%200%201%206%2C6%20v34%20a6%2C6%200%200%201%20-6%2C6%20h-48%20a6%2C6%200%200%201%20-6%2C-6%20v-34%20a6%2C6%200%200%201%206%2C-6%20Z%22%20fill%3D%22%232DD4BF%22/%3E%3Cpath%20d%3D%22M44%2C34%20v-4%20a2%2C2%200%200%201%202%2C-2%20h16%20a2%2C2%200%200%201%202%2C2%20v4%20Z%22%20fill%3D%22%230B3B39%22/%3E%3Cpath%20d%3D%22M24%2C52%20h60%20v6%20h-60%20Z%22%20fill%3D%22%230B3B39%22/%3E%3Cpath%20d%3D%22M48%2C52%20h12%20v10%20a2%2C2%200%200%201%20-2%2C2%20h-8%20a2%2C2%200%200%201%20-2%2C-2%20Z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E"
+  },
+  {
+   "accent": "#c2410c",
+   "category": "Tools",
+   "description": "FoxiAlert watches FoxiGrow and notifies you only when a truly new, doable task appears — one notification per task, with its platform, name and reward. Blocked words, filters and a rolling 24-hour graph keep the noise out.",
+   "features": [
+    "One notification per new doable task",
+    "Reward colour coding from $0.01 to $0.06+",
+    "Blocked-word filter with whole-word matching",
+    "Rolling last-24-hours activity graph",
+    "Optional AI judge with your own key"
+   ],
+   "icon": "bell",
+   "id": "foxialert",
+   "name": "FoxiAlert",
+   "short": "Instant alerts for new FoxiGrow tasks you can actually do.",
+   "versions": [
+    {
+     "date": "2026-12-17",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/foxialert-v5.3/FoxiAlert44.apk",
+     "notes": "Installs over v43, keeping settings, login, filters and history.",
+     "size": "232 KB",
+     "version": "5.3"
+    },
+    {
+     "date": "",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/foxialert-v5.2/FoxiAlert43.apk",
+     "notes": "Previous release (build 43).",
+     "size": "216 KB",
+     "version": "5.2"
+    }
+   ],
+   "logo": "data:image/webp;base64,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"
+  },
+  {
+   "accent": "#0369a1",
+   "category": "Tools",
+   "description": "ClearFloat uses Android's accessibility service to clear app data for you — one app at a time, always with a confirmation, so the wrong app is never cleared by mistake.",
+   "features": [
+    "One app at a time, never the wrong app",
+    "Confirmation before every clear",
+    "Floating access while you work"
+   ],
+   "icon": "eraser",
+   "id": "clearfloat",
+   "name": "ClearFloat",
+   "short": "Clear an app's data safely, one app at a time, with confirm.",
+   "versions": [
+    {
+     "date": "",
+     "download": "",
+     "notes": "APK not published yet.",
+     "size": "",
+     "version": "1.6.5"
+    }
+   ],
+   "logo": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20108%20108%22%3E%3Crect%20width%3D%22108%22%20height%3D%22108%22%20fill%3D%22%23F2F7F6%22/%3E%3Cpath%20d%3D%22M54%2C20%20C62%2C33%2086%2C46%2086%2C58%20C86%2C74%2071%2C86%2054%2C86%20C37%2C86%2022%2C74%2022%2C58%20C22%2C46%2046%2C33%2054%2C20z%22%20fill%3D%22%230F766E%22/%3E%3Cpath%20d%3D%22M38%2C60%20L50%2C72%20L72%2C48%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E"
+  },
+  {
+   "accent": "#1f2937",
+   "category": "Games",
+   "description": "SHADOW: The Last Tick is a cinematic silhouette story game. Walk through five large hand-built levels, follow the light, and piece together what the last tick means.",
+   "features": [
+    "Five big story levels",
+    "Silhouette art with cinematic scenes",
+    "Touch controls, plays offline"
+   ],
+   "icon": "moon",
+   "id": "shadow",
+   "name": "SHADOW: The Last Tick",
+   "short": "A dark silhouette story game in five big levels.",
+   "versions": [
+    {
+     "date": "2026-12-15",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/shadow-v2.4/Shadow12.apk",
+     "notes": "Complete v2 with all five levels.",
+     "size": "2.85 MB",
+     "version": "2.4"
+    },
+    {
+     "date": "",
+     "download": "https://github.com/loveaisamim-web/ontik-apps-releases/releases/download/shadow-v2.3/Shadow11.apk",
+     "notes": "Previous release (build 11).",
+     "size": "1.16 MB",
+     "version": "2.3"
+    }
+   ],
+   "logo": "data:image/webp;base64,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"
+  }
+ ],
+ "store": {
+  "developer": "Samim",
+  "name": "ONTIK Apps",
+  "tagline": "Android apps and games, made one at a time.",
+  "releaseRepo": "loveaisamim-web/ontik-apps-releases"
+ }
+}
