@@ -43,3 +43,5 @@ The page reads the GitHub Releases of this same repository
 3. Root directory: `website` · Branch: `main` ·
    Build command: *(empty)* · Deploy command: `npx wrangler deploy`
 4. Done. From then on, GitHub changes deploy automatically.
+
+Auto deploy check: 2026-12-30 04:43
